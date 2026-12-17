@@ -64,7 +64,7 @@ https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1da
 #EXTINF:-1 tvg-id="fastch_v2_busns" tvg-name="商業財經（Business Premium）" group-title="日本新聞與氣象",商業財經（Business Premium）
 https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
 
-#EXTINF:-1 tvg-id="fastch_v2_entns" tvg-name="日本娛樂新聞" group-title="日本新聞與氣象",日本娛樂新聞
+#EXTINF:-1 tvg-id="fastch_v2_entns" tvg-name="ORICON NEWS（日本娛樂新聞）" group-title="日本新聞與氣象",ORICON NEWS（日本娛樂新聞）
 https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
 
 #EXTINF:-1 tvg-id="rch_103" tvg-name="NewsWorld 國際新聞" group-title="日本新聞與氣象",NewsWorld 國際新聞
