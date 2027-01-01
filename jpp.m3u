@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="NHK東京・総合_jp" tvg-name="NHK 綜合台（東京）" group-title="日本地上波",NHK 綜合台（東京）
-http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
+https://tsb-mega.i9.ee/stream/nhkg_avc_1080p
 
 #EXTINF:-1 tvg-id="JOAXDTV.jp" tvg-name="日本電視台（日テレ）" group-title="日本地上波",日本電視台（日テレ）
 #EXTVLCOPT:http-referrer=https://mov3.co/
@@ -44,9 +44,6 @@ http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs31&isp=7
 
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK WORLD-JAPAN（英語）" group-title="日本衛星與國際台",NHK WORLD-JAPAN（英語）
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
-
-#EXTINF:-1 tvg-id="NHKWorldPremium.jp@SD" tvg-name="NHK WORLD PREMIUM（日語）" group-title="日本衛星與國際台",NHK WORLD PREMIUM（日語）
-https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 
 #EXTINF:-1 tvg-id="CGNTVJapan.jp@SD" tvg-name="CGN 日本台（CGNTV Japan）" group-title="日本衛星與國際台",CGN 日本台（CGNTV Japan）
 #EXTVLCOPT:http-referrer=http://japan.cgntv.net/HD_player_jp.html
@@ -138,9 +135,6 @@ https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
 
 #EXTINF:-1 tvg-id="fastch_v2_travl" tvg-name="今天吃什麼？（今日のごはんなに？）" group-title="日本旅遊與生活",今天吃什麼？（今日のごはんなに？）
 https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
-
-#EXTINF:-1 tvg-id="fastch_v2_pett1" tvg-name="寵物 TV" group-title="日本旅遊與生活",寵物 TV
-https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
 
 #EXTINF:-1 tvg-id="fastch_v2_snyon" tvg-name="FASHIONPLUS 時尚台" group-title="日本旅遊與生活",FASHIONPLUS 時尚台
 https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
